@@ -1,0 +1,124 @@
+/* Team portraits: square artwork inside horizontal nameplates. */
+#view-credits .credits-block { padding-top: clamp(24px, 4vw, 48px); }
+.credits-grid { display: grid; gap: clamp(28px, 4vw, 56px); }
+.credit-feature {
+    display: grid;
+    grid-template-columns: clamp(112px, 29vw, 350px) minmax(0, 1fr);
+    align-items: stretch;
+    border: 1px solid var(--line-strong);
+    border-radius: 14px;
+    overflow: hidden;
+    background: var(--surface);
+}
+.credit-scene {
+    position: relative;
+    isolation: isolate;
+    display: grid;
+    place-items: end center;
+    overflow: hidden;
+    aspect-ratio: 16 / 10;
+    border-radius: 12px 12px 3px 3px;
+    background: #271c3b;
+}
+.credit-feature .credit-scene { aspect-ratio: 1; align-self: center; border-radius: 0; }
+.credit-feature .credit-figure { width: 100%; height: 100%; }
+.credit-feature .credit-copy {
+    display: flex; flex-direction: column; justify-content: center; align-items: flex-start;
+    padding: clamp(16px, 4vw, 56px);
+}
+.credit-feature .credit-name { font-size: clamp(25px, 6vw, 78px); }
+.credit-feature .credit-role { margin: 8px 0 0; }
+.credit-scenery { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.credit-scene::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(180deg, transparent 24%, #1d122b99);
+    pointer-events: none;
+}
+.credit-figure {
+    position: absolute;
+    z-index: 1;
+    left: 50%;
+    bottom: 0;
+    translate: -50% 0;
+    width: 84%;
+    height: 91%;
+    display: grid;
+    place-items: end center;
+}
+.credit-figure img, .credit-initial { grid-area: 1 / 1; }
+.credit-figure img {
+    width: 100%; height: 100%; object-fit: contain; object-position: center bottom;
+    filter: drop-shadow(0 6px 14px #140b27a6);
+    transition: transform .28s var(--ease);
+}
+.credit-scene img[hidden] { display: none; }
+.credit-figure:has(img:not([hidden])) .credit-initial { visibility: hidden; }
+.credit-initial { align-self: center; color: #efe1ff; font: 700 clamp(68px, 13vw, 180px)/1 var(--font-display); }
+.credit-feature:focus-within .credit-figure img { transform: translateY(-4px); }
+@media (hover: hover) {
+    .credit-feature:hover .credit-figure img { transform: translateY(-4px); }
+}
+.credit-copy { min-width: 0; }
+.credit-role { margin-bottom: 8px; color: var(--accent); font-size: 14px; font-weight: 600; overflow-wrap: anywhere; }
+.credit-name { font: 700 clamp(42px, 7vw, 94px)/.98 var(--font-display); letter-spacing: -.065em; overflow-wrap: anywhere; }
+.credit-bio { max-width: 48ch; margin-top: 16px; color: var(--muted); line-height: 1.6; overflow-wrap: anywhere; white-space: pre-line; }
+.credit-actions { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; margin-top: 20px; }
+.credit-profile, .credit-social {
+    display: inline-flex; align-items: center; gap: 7px; min-height: 44px; max-width: 100%;
+    padding: 8px 12px; border: 1px solid var(--line-strong); border-radius: 7px;
+    background: transparent; color: var(--text); font-size: 13px; font-weight: 600;
+    text-decoration: none; overflow-wrap: anywhere;
+}
+.credit-profile { cursor: pointer; background: var(--accent); color: var(--accent-ink); border-color: transparent; }
+.credit-profile:hover { background: var(--accent-strong); }
+.credit-social:hover { background: var(--surface-hover); }
+.credit-social svg { flex: none; width: 16px; height: 16px; fill: currentColor; }
+.credit-modal {
+    position: fixed; inset: 0; margin: auto; padding: 0;
+    width: min(460px, calc(100% - 24px)); max-width: none; max-height: calc(100dvh - 32px);
+    border: 1px solid var(--line-strong); border-radius: 16px;
+    background: var(--surface); color: var(--text); overflow: auto; overscroll-behavior: contain;
+}
+.credit-modal::backdrop { background: #10091ec9; }
+.credit-modal-panel { position: relative; }
+.credit-modal-banner { height: clamp(118px, 30vw, 156px); background: #403055; }
+.credit-modal-banner img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.credit-modal-content { position: relative; padding: 52px 20px 20px; }
+.credit-modal-avatar {
+    position: absolute; top: -48px; left: 20px;
+    display: grid; place-items: center; width: 90px; height: 90px;
+    border: 6px solid var(--surface); border-radius: 50%; overflow: hidden;
+    background: var(--surface-2); color: var(--accent);
+    font: 700 34px/1 var(--font-display);
+}
+.credit-modal-avatar > * { grid-area: 1 / 1; }
+.credit-modal-avatar img { width: 100%; height: 100%; object-fit: cover; }
+.credit-modal :is(.credit-modal-avatar, .credit-modal-banner) img[hidden] { display: none; }
+.credit-modal-avatar:has(img:not([hidden])) span { visibility: hidden; }
+.credit-modal-name { font: 700 30px/1.1 var(--font-display); letter-spacing: -.045em; overflow-wrap: anywhere; }
+.credit-modal-role {
+    display: inline-block; margin-top: 8px; padding: 3px 8px; border-radius: 5px;
+    background: var(--accent-soft); color: var(--accent); font-size: 13px; font-weight: 600; overflow-wrap: anywhere;
+}
+.credit-modal-section { margin-top: 16px; padding: 12px 14px; border-radius: 9px; background: var(--bg-elev); }
+.credit-modal-section h3 { font-size: 14px; }
+.credit-modal-section .credit-bio, .credit-modal-section .credit-actions { margin-top: 7px; }
+.credit-modal-close {
+    position: absolute; z-index: 2; top: 12px; right: 12px;
+    display: grid; place-items: center; width: 44px; height: 44px;
+    border: 1px solid #fff5; border-radius: 8px; background: #201832; color: #fff;
+    font-size: 24px; cursor: pointer;
+}
+.credit-modal-close:hover { background: #3c2a54; }
+body:has(.credit-modal[open]) { overflow: hidden; }
+@media (max-width: 600px) {
+    .credit-feature .credit-copy { padding: 12px; }
+    .credit-feature .credit-role { font-size: 12px; margin-top: 4px; }
+    .credit-feature .credit-bio { font-size: 13px; margin-top: 8px; }
+    .credit-feature .credit-actions { margin-top: 10px; }
+}
+@media (prefers-reduced-motion: reduce) {
+    .credit-feature:is(:hover, :focus-within) .credit-figure img { transform: none; }
+}

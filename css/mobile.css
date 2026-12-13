@@ -1,0 +1,108 @@
+/* ============================================================
+   CoreTeam.LLC — mobile.css
+   All rules here apply at <= 900px (loaded after style.css).
+   ============================================================ */
+
+@media (max-width: 900px) {
+
+    :root {
+        --safe-top: env(safe-area-inset-top, 0px);
+        --safe-bottom: env(safe-area-inset-bottom, 0px);
+        --burger-size: 44px;
+    }
+
+    html { min-height: 100%; }
+
+    .page-head h1 { font-size: clamp(30px, 9vw, 42px); margin-bottom: 10px; }
+    .page-head p { font-size: 14px; line-height: 1.65; }
+
+    /* ---------- project cards ---------- */
+    .projects-block { padding: 18px clamp(16px, 4.5vw, 24px) 44px; }
+    .projects-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 10px;
+    }
+    .project-card { border-radius: 15px; }
+    .project-card-media { aspect-ratio: 4 / 3; }
+    .project-card-body { padding: 11px 12px 13px; gap: 4px; }
+    .project-card-title { font-size: 13.5px; white-space: normal; overflow-wrap: anywhere; }
+    .project-card-desc { font-size: 11px; -webkit-line-clamp: 2; }
+    .project-card-foot { font-size: 9px; padding-top: 6px; }
+    .project-card-tag { top: 8px; left: 8px; font-size: 8px; padding: 4px 8px; }
+    .project-card-open { display: none; }
+
+    /* ---------- lightbox ---------- */
+    .lightbox { padding: 0; }
+    .lightbox img { max-width: 94vw; max-height: 80dvh; border-radius: 8px; }
+    .lightbox-arrow {
+        width: 40px;
+        height: 40px;
+        background: rgba(0, 0, 0, 0.55);
+    }
+    .lightbox-arrow svg { width: 20px; height: 20px; }
+    .lightbox-prev { left: 8px; }
+    .lightbox-next { right: 8px; }
+    .lightbox-close { top: calc(12px + var(--safe-top)); right: 12px; width: 38px; height: 38px; }
+    .lightbox-counter { bottom: calc(16px + var(--safe-bottom)); font-size: 10.5px; }
+
+    /* ---------- donate ---------- */
+    .donate-wrapper {
+        display: flex;
+        flex-direction: column;
+        justify-content: flex-start;
+        gap: 26px;
+        min-height: calc(100dvh - 24px);
+        padding: calc(84px + var(--safe-top)) 20px 40px;
+        text-align: center;
+    }
+    .donate-content { max-width: 100%; }
+    .donate-content h1 { font-size: clamp(30px, 9vw, 44px); }
+    .donate-content p { font-size: 14px; margin: 0 auto; }
+    .donate-btn {
+        width: 100%;
+        max-width: 380px;
+        justify-content: center;
+        font-size: 15.5px;
+        padding: 15px 24px;
+        margin-top: 24px;
+    }
+    .donate-btn svg { width: 22px; height: 22px; }
+    .donate-note { text-align: center; font-size: 10px !important; }
+    .donate-art { max-width: 100%; }
+    .donate-art img { max-height: 42dvh; }
+
+    /* ---------- language ---------- */
+    .lang-dropdown { min-width: 176px; }
+
+    .empty-state { padding: 34px 18px; font-size: 11px; }
+}
+
+/* ---------- narrow phones ---------- */
+@media (max-width: 390px) {
+    .projects-grid { gap: 8px; }
+    .project-card-title { font-size: 12.5px; }
+}
+
+@media (max-width: 340px) {
+    .projects-grid { grid-template-columns: minmax(0, 1fr); }
+    .side-nav a { font-size: 14px; }
+}
+
+@media (max-width: 900px) {
+    #view-projects .page-head h1 h1 { font-size: clamp(36px, 12vw, 54px); }
+    #view-projects .page-head { padding-top: 92px; }
+}
+
+/* Catalog cards share the music library layout. */
+@media (max-width: 900px) {
+    #view-projects .projects-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+    #view-projects .project-card { padding: 8px; border-radius: 5px; }
+    #view-projects .project-card-media { aspect-ratio: 1; }
+    #view-projects .project-card-body { padding: 10px 0 3px; }
+    #view-projects .project-card-title { font-size: 13px; white-space: normal; }
+    #view-projects .project-card-open { display: inline-flex; width: 32px; height: 32px; right: 8px; bottom: 8px; }
+    #view-projects .project-card-tag { max-width: calc(100% - 16px); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+}
+@media (max-width: 340px) {
+    #view-projects .projects-grid { grid-template-columns: minmax(0, 1fr); }
+}
