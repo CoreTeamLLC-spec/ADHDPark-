@@ -1,0 +1,18 @@
+[
+  {
+    "id": 2,
+    "name": "Алекс",
+    "role": "Художник",
+    "bio": "Рисует персонажей и интерфейсы.",
+    "fullBio": "Рисует персонажей и интерфейсы для игр CoreTeam.LLC.",
+    "portrait": "./images/credits/alex-portrait.webp",
+    "banner": "./images/credits/alex-banner.webp",
+    "socials": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/username",
+        "icon": "github"
+      }
+    ]
+  }
+]

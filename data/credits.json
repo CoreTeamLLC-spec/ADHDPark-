@@ -1,0 +1,46 @@
+[
+  {
+    "id": 1,
+    "name": "Boofy",
+    "role": "Директор",
+    "bio": "Разработчик CoreTeam.LLC.",
+    "fullBio": "Разработчик CoreTeam.LLC. Работает над графикой.",
+    "avatar": "./images/credits/boofy-avatar.webp",
+    "portrait": "./images/credits/boofy-portrait.webp",
+    "banner": "./images/credits/BannerBoofy.jpg",
+    "socials": [
+      {
+        "label": "YouTube",
+        "url": "https://www.youtube.com/@Boofy09_Official",
+        "icon": "youtube"
+      },
+      {
+        "label": "Telegram Channel",
+        "url": "https://t.me/Boofy_Channel",
+        "icon": "telegram"
+      }
+    ]
+      },
+      {
+    "id": 2,
+    "name": "Vilka",
+    "role": "Заместитель директора",
+    "bio": "Разработчик CoreTeam.LLC.",
+    "fullBio": "Разработчик CoreTeam.LLC. Работает над сюжетом и фоном.",
+    "avatar": "./images/credits/vilka-avatar.webp",
+    "portrait": "./images/credits/vilka-portrait.webp",
+    "banner": "./images/credits/BannerVilka.jpg",
+    "socials": [
+      {
+        "label": "YouTube",
+        "url": "https://www.youtube.com/@vilka1ka",
+        "icon": "youtube"
+      },
+      {
+        "label": "Telegram Channel",
+        "url": "https://t.me/vilka6ka",
+        "icon": "telegram"
+      }
+    ]
+  }
+]
