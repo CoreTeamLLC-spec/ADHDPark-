@@ -1,0 +1,144 @@
+{
+    "meta": {
+        "description": "CoreTeam.LLC creates full-cycle games and digital projects: design, development and sound."
+    },
+    "site": {
+        "title": "CoreTeam.LLC — Games & Digital Projects"
+    },
+    "a11y": {
+        "skip": "Skip to content"
+    },
+    "nav": {
+        "home": "Home",
+        "projects": "Projects",
+        "playlist": "Music",
+        "credits": "Team",
+        "label": "Site navigation",
+        "menu": "Menu",
+        "language": "Change language"
+    },
+    "sidebar": {
+        "copyright": "© 2026 CoreTeam.LLC"
+    },
+    "home": {
+        "title": "We make games and apps.",
+        "desc1": "CoreTeam handles design, development and sound in-house.",
+        "releaseFormat": "Friday Night Funkin’ mod",
+        "releaseSummary": "An Among Us crossover where you prove your innocence in a rap battle.",
+        "releaseAction": "About the game",
+        "soundtrack": "Soundtrack",
+        "ctaPlaylist": "Listen to the soundtrack",
+        "workAll": "All projects"
+    },
+    "projects": {
+        "title": "Projects",
+        "eyebrow": "Project",
+        "subtitle": "Games and apps by CoreTeam. Open a project for screenshots and downloads.",
+        "loading": "Loading...",
+        "empty": "No projects yet.",
+        "back": "Back to projects",
+        "description": "Description",
+        "details": "Details",
+        "screenshots": "Screenshots",
+        "download": "Download",
+        "updated": "Updated",
+        "version": "Version",
+        "size": "Size",
+        "category": "Category",
+        "developer": "Developer",
+        "open": "Open project",
+        "sourcesHint": "Available download sources",
+        "externalHint": "opens in a new tab",
+        "soonEyebrow": "Catalog",
+        "soonTitle": "New projects coming soon",
+        "soonDesc": "We're working on new games and will show them soon.",
+        "builds": "Downloads",
+        "noBuilds": "No downloads are available for this project yet."
+    },
+    "playlist": {
+        "library": "Playlists",
+        "libraryIntro": "Game soundtracks and your saved tracks.",
+        "allTracks": "All tracks",
+        "favorites": "Favorites",
+        "favoritesEmpty": "Tap the heart next to a track in another playlist to save it here.",
+        "playList": "Play playlist",
+        "eyebrow": "Media Library",
+        "title": "Music",
+        "albums": "albums",
+        "openAlbum": "Open album",
+        "backToAlbums": "All albums",
+        "desc": "Pick a track — the music keeps playing even when you switch tabs.",
+        "loading": "Loading...",
+        "empty": "No tracks.",
+        "song": "Song",
+        "tracksTitle": "Tracks",
+        "tracks": "tracks",
+        "trackOne": "track",
+        "trackFew": "tracks",
+        "trackMany": "tracks",
+        "play": "Play",
+        "pause": "Pause",
+        "minUnit": "min",
+        "hourUnit": "h",
+        "intro": "Soundtracks from our projects.",
+        "playAlbum": "Play album"
+    },
+    "player": {
+        "speed": "Playback speed",
+        "speedLimited": "YouTube only supports certain speeds for each video.",
+        "nowPlaying": "Now playing",
+        "expand": "Expand player",
+        "close": "Close player",
+        "closeMini": "Hide player",
+        "prev": "Previous track",
+        "next": "Next track",
+        "playPause": "Play or pause",
+        "shuffle": "Shuffle",
+        "repeat": "Repeat",
+        "mute": "Mute",
+        "unmute": "Unmute",
+        "noCover": "No cover",
+        "repeatOff": "Repeat off",
+        "repeatAll": "Repeat playlist",
+        "repeatOne": "Repeat track",
+        "playError": "Error: audio file not found or blocked.",
+        "ytLoading": "YouTube player is still loading. Please wait...",
+        "fileError": "Failed to load the file. Check the link.",
+        "region": "Music player",
+        "seek": "Playback position",
+        "volume": "Volume"
+    },
+    "errors": {
+        "projectsNotFound": "File data/projects/index.json not found",
+        "projectNotFound": "Not found"
+    },
+    "lang": {
+        "label": "Language",
+        "ru": "Русский",
+        "en": "English"
+    },
+    "donate": {
+        "nav": "Support",
+        "eyebrow": "Support",
+        "title": "Support CoreTeam",
+        "desc": "If you like what we do, you can support the team and help us ship the next project.",
+        "button": "Donate",
+        "note": "Every donation goes into new games, music and experiments."
+    },
+    "credits": {
+        "about": "About me",
+        "links": "Links",
+        "eyebrow": "People",
+        "title": "Team",
+        "desc": "The people who design, build and score our games.",
+        "loading": "Loading...",
+        "empty": "The people behind our projects will appear here soon.",
+        "openProfile": "Open profile",
+        "close": "Close"
+    },
+    "theme": {
+        "toggle": "Toggle theme",
+        "light": "Switch to light theme",
+        "dark": "Switch to dark theme"
+    }
+}
